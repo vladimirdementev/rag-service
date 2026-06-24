@@ -1,0 +1,45 @@
+### Проверка состояния и индекса
+GET http://localhost:8080/api/health
+
+### Переиндексировать вручную
+POST http://localhost:8080/api/ingest
+
+### REST в Quarkus
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+  "query": "Как создать REST endpoint в Quarkus?"
+}
+
+### Dev mode
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+  "query": "Как работает dev mode в Quarkus?"
+}
+
+### Hibernate ORM
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+  "query": "Нужен ли persistence.xml для Hibernate ORM в Quarkus?"
+}
+
+### Невалидный запрос — пустой запрос
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+  "query": ""
+}
+
+### Невалидный запрос — слишком короткий запрос
+POST http://localhost:8080/api/query
+Content-Type: application/json
+
+{
+  "query": "ab"
+}
